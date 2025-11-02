@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RANGALAY — जंगल का रंगीन स्कूल</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#f59e0b;--deep:#0f766e;--bg:#fbf9f6}
+    *{box-sizing:border-box}
+    body{font-family:'Noto Sans Devanagari', system-ui, -apple-system, Arial; margin:0; background:var(--bg); color:#073642}
+    header{background:linear-gradient(90deg,#0ea5a3 0%, #06b6d4 100%); color:white; padding:28px 16px; text-align:center}
+    .container{max-width:980px;margin:24px auto;padding:0 16px}
+    h1{margin:0;font-size:2.2rem;letter-spacing:1px}
+    p.lead{margin:8px 0 0;font-size:1.05rem;opacity:0.95}
+    .hero{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+    .card{background:white;border-radius:12px;box-shadow:0 6px 18px rgba(10,10,10,0.08);overflow:hidden}
+    .hero .visual{height:360px;background-image:url('A_webpage_screenshot_of_Rangalay:_Jungle_Ka_Rangee.png');background-size:cover;background-position:center}
+    .content{padding:18px}
+    .three{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .tile{flex:1 1 200px;background:linear-gradient(180deg,#ffffff,#f8fbfb);padding:12px;border-radius:10px;min-width:180px}
+    .tile h3{margin:0 0 6px;font-size:1.05rem}
+    .cta{display:inline-block;margin-top:12px;background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+    .contact{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    .details{padding:18px}
+    .map{background:#e6f7f4;border-radius:10px;padding:12px}
+    address{font-style:normal;line-height:1.6}
+    footer{margin-top:24px;padding:18px 0;text-align:center;color:#475569}
+    @media (max-width:800px){.contact{grid-template-columns:1fr}; .hero .visual{height:260px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>RANGALAY — जंगल का रंगीन स्कूल</h1>
+      <p class="lead">बच्चों के लिए प्रकृति के साथ कला और खेल का आनंद — पहला हफ्ता बिलकुल मुफ्त!</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card visual" role="img" aria-label="रंगालय का पोस्टर"></div>
+      <div class="card content">
+        <h2>हम क्या पढ़ाते हैं?</h2>
+        <p>प्राकृतिक चीज़ों — पत्ते, फूल, टहनी से कला बनाना, रंगों का जादू, और मिल कर खेलना। उम्र: 4–10 वर्ष (अनुकूलन योग्य)।</p>
+        <div class="three">
+          <div class="tile">
+            <h3>क्या सीखोगे?</h3>
+            <div>पत्ता, फूल, टहनी से कला।</div>
+          </div>
+          <div class="tile">
+            <h3>क्या सोचोगे?</h3>
+            <div>हरी घास! और रंगों का जश्न।</div>
+          </div>
+          <div class="tile">
+            <h3>क्या सिखाएंगे?</h3>
+            <div>मज़ा और सीख — कोई एग्ज़ाम नहीं।</div>
+          </div>
+        </div>
+        <a class="cta" href="#contact">रजिस्टर करें — पहला हफ्ता मुफ़्त</a>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="card details">
+        <h2 id="contact">संपर्क और विवरण</h2>
+        <p>नीचे दिए गए पते और नंबर पर आप हमसे संपर्क कर सकते हैं या सीधे आकर मिलें।</p>
+
+        <h3>फोन</h3>
+        <p><strong>7553997321</strong></p>
+
+        <h3>ईमेल</h3>
+        <p><a href="mailto:rangalay.educations@gmail.com">rangalay.educations@gmail.com</a></p>
+
+        <h3>पता</h3>
+        <address>
+          The Assistant Wildlife Warden,<br>
+          Neyyar Wildlife Sanctuary,<br>
+          Neyyar Dam,<br>
+          Thiruvananthapuram,<br>
+          Kerala, India — PIN: 695572
+        </address>
+
+        <p style="margin-top:12px;font-size:0.95rem;color:#065f46">नोट: यह एक डेमो/फेक वेबसाइट पेज है जो पोस्टर के QR कोड के लिए उपयोग किया जा सकता है।</p>
+      </div>
+
+      <div class="card map">
+        <h3>स्कूल का दृश्य</h3>
+        <p>यहाँ पोस्टर का डिज़ाइन और कुछ दृश्य दिखाए गए हैं।</p>
+        <div style="height:220px;border-radius:8px;background-image:url('A_2D_digital_illustration_advertisement_in_Hindi_p.png');background-size:cover;background-position:center"></div>
+
+        <p style="margin-top:10px">QR कोड स्कैन करने पर यह पेज खुलने जैसा दिखेगा — आप इसे असली वेबसाइट से लिंक भी कर सकते हैं।</p>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 RANGALAY — Jungle Ka Rangin School • संपर्क: 7553997321 • rangalay.educations@gmail.com
+    </footer>
+  </main>
+</body>
+</html>
